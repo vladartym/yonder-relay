@@ -1,5 +1,8 @@
 # Yonder relay
 
+> **This repository is archived.** The relay now lives in
+> [heyyonder/yonder/relay](https://github.com/heyyonder/yonder/tree/main/relay).
+
 [![The home page of Yonder at yonder.so](yonder.png)](https://yonder.so)
 
 [Yonder](https://yonder.so) lets you chat with the coding agents on your
